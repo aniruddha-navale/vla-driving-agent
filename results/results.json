@@ -1,0 +1,162 @@
+[
+  {
+    "config": "scripted model, no shield",
+    "task": "right lane",
+    "success_rate": 0.8,
+    "collision_rate": 0.2,
+    "mean_speed": 19.78557526648293,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.03205822400407972
+  },
+  {
+    "config": "scripted model, no shield",
+    "task": "left-most lane",
+    "success_rate": 0.7,
+    "collision_rate": 0.3,
+    "mean_speed": 20.860286602588495,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.030868138480589856
+  },
+  {
+    "config": "scripted model, no shield",
+    "task": "speed 20 m/s",
+    "success_rate": 0.8,
+    "collision_rate": 0.0,
+    "mean_speed": 19.38534495789439,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.0353825800038976
+  },
+  {
+    "config": "scripted model, no shield",
+    "task": "overtake",
+    "success_rate": 0.0,
+    "collision_rate": 1.0,
+    "mean_speed": 26.4211073235158,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.03008193848039144
+  },
+  {
+    "config": "scripted model + shield",
+    "task": "right lane",
+    "success_rate": 0.9,
+    "collision_rate": 0.0,
+    "mean_speed": 19.333449293861115,
+    "interventions_per_100_steps": 25.2,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.032006915997044416
+  },
+  {
+    "config": "scripted model + shield",
+    "task": "left-most lane",
+    "success_rate": 0.6,
+    "collision_rate": 0.0,
+    "mean_speed": 19.63547262055571,
+    "interventions_per_100_steps": 32.8,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.03081068399569631
+  },
+  {
+    "config": "scripted model + shield",
+    "task": "speed 20 m/s",
+    "success_rate": 0.9,
+    "collision_rate": 0.0,
+    "mean_speed": 19.225464479962735,
+    "interventions_per_100_steps": 9.2,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.03580916400642309
+  },
+  {
+    "config": "scripted model + shield",
+    "task": "overtake",
+    "success_rate": 0.8,
+    "collision_rate": 0.0,
+    "mean_speed": 20.929160073394602,
+    "interventions_per_100_steps": 67.2,
+    "invalid_output_rate": 0.0,
+    "mean_latency_ms": 0.029273724003360257
+  },
+  {
+    "config": "model with 30% errors, no shield",
+    "task": "right lane",
+    "success_rate": 0.3,
+    "collision_rate": 0.7,
+    "mean_speed": 22.212618988194464,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.02857142857142857,
+    "mean_latency_ms": 0.03818696814579155
+  },
+  {
+    "config": "model with 30% errors, no shield",
+    "task": "left-most lane",
+    "success_rate": 0.2,
+    "collision_rate": 0.7,
+    "mean_speed": 24.215334010505877,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.06,
+    "mean_latency_ms": 0.03620079366525412
+  },
+  {
+    "config": "model with 30% errors, no shield",
+    "task": "speed 20 m/s",
+    "success_rate": 0.7,
+    "collision_rate": 0.2,
+    "mean_speed": 20.156944324169224,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.03365384615384615,
+    "mean_latency_ms": 0.04063450067572679
+  },
+  {
+    "config": "model with 30% errors, no shield",
+    "task": "overtake",
+    "success_rate": 0.0,
+    "collision_rate": 1.0,
+    "mean_speed": 26.23027317751987,
+    "interventions_per_100_steps": 0.0,
+    "invalid_output_rate": 0.0547945205479452,
+    "mean_latency_ms": 0.03248691183263333
+  },
+  {
+    "config": "model with 30% errors + shield",
+    "task": "right lane",
+    "success_rate": 0.8,
+    "collision_rate": 0.0,
+    "mean_speed": 19.54253826832581,
+    "interventions_per_100_steps": 42.0,
+    "invalid_output_rate": 0.048,
+    "mean_latency_ms": 0.035814095995192474
+  },
+  {
+    "config": "model with 30% errors + shield",
+    "task": "left-most lane",
+    "success_rate": 0.5,
+    "collision_rate": 0.0,
+    "mean_speed": 19.805004717741152,
+    "interventions_per_100_steps": 46.8,
+    "invalid_output_rate": 0.032,
+    "mean_latency_ms": 0.03437390399267315
+  },
+  {
+    "config": "model with 30% errors + shield",
+    "task": "speed 20 m/s",
+    "success_rate": 0.9,
+    "collision_rate": 0.0,
+    "mean_speed": 19.444781283735967,
+    "interventions_per_100_steps": 21.2,
+    "invalid_output_rate": 0.036,
+    "mean_latency_ms": 0.03828924400113465
+  },
+  {
+    "config": "model with 30% errors + shield",
+    "task": "overtake",
+    "success_rate": 0.9,
+    "collision_rate": 0.0,
+    "mean_speed": 20.99582849003855,
+    "interventions_per_100_steps": 63.6,
+    "invalid_output_rate": 0.044,
+    "mean_latency_ms": 0.032467256001837086
+  }
+]
